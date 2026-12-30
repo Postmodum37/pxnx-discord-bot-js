@@ -9,7 +9,7 @@ Slash-command Discord bot with music playback via companion Searchy API. Modular
 ## RUNTIME
 
 - **Runtime**: Bun (JS/TS runtime)
-- **Node**: 25.0.0 (controlled by `mise.toml`)
+- **Node**: 26.15.1 (controlled by `mise.toml`)
 - **Discord.js**: v14 with `@discordjs/voice` + `@discordjs/opus`
 - **Module system**: ES modules (`"type": "module"`)
 
